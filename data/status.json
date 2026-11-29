@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-28T12:45:59+09:00",
+ "updated": "2026-11-29T11:52:55+09:00",
  "sources": [
   {
    "name": "沖縄県",
    "region": "県",
    "home": "https://www.pref.okinawa.lg.jp/",
    "ok": true,
-   "count": 187,
-   "new": 7,
+   "count": 179,
+   "new": 0,
    "errors": []
   },
   {
@@ -16,7 +16,7 @@
    "home": "https://www.city.nago.okinawa.jp/",
    "ok": true,
    "count": 20,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -25,7 +25,7 @@
    "home": "https://www.vill.kunigami.okinawa.jp/",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -34,7 +34,7 @@
    "home": "https://www.vill.ogimi.okinawa.jp/",
    "ok": true,
    "count": 60,
-   "new": 3,
+   "new": 0,
    "errors": []
   },
   {
@@ -43,7 +43,7 @@
    "home": "https://www.vill.higashi.okinawa.jp/",
    "ok": true,
    "count": 60,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -70,7 +70,7 @@
    "home": "https://www.vill.onna.okinawa.jp/",
    "ok": true,
    "count": 100,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -88,7 +88,7 @@
    "home": "https://www.town.kin.okinawa.jp/",
    "ok": true,
    "count": 60,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -124,7 +124,7 @@
    "home": "https://www.city.ginowan.lg.jp/",
    "ok": true,
    "count": 60,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -133,7 +133,7 @@
    "home": "https://www.city.urasoe.lg.jp/",
    "ok": true,
    "count": 20,
-   "new": 5,
+   "new": 0,
    "errors": []
   },
   {
@@ -142,7 +142,7 @@
    "home": "https://www.city.okinawa.okinawa.jp/",
    "ok": true,
    "count": 10,
-   "new": 4,
+   "new": 0,
    "errors": []
   },
   {
@@ -151,7 +151,7 @@
    "home": "https://www.city.uruma.lg.jp/",
    "ok": true,
    "count": 10,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -160,7 +160,7 @@
    "home": "https://www.vill.yomitan.okinawa.jp/",
    "ok": true,
    "count": 60,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -169,7 +169,7 @@
    "home": "https://www.town.kadena.okinawa.jp/",
    "ok": true,
    "count": 15,
-   "new": 3,
+   "new": 0,
    "errors": []
   },
   {
@@ -177,8 +177,8 @@
    "region": "中部",
    "home": "https://www.chatan.jp/",
    "ok": true,
-   "count": 46,
-   "new": 1,
+   "count": 44,
+   "new": 0,
    "errors": []
   },
   {
@@ -196,7 +196,7 @@
    "home": "https://www.vill.nakagusuku.okinawa.jp/",
    "ok": true,
    "count": 100,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -205,7 +205,7 @@
    "home": "https://www.town.nishihara.okinawa.jp/",
    "ok": true,
    "count": 100,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -213,8 +213,8 @@
    "region": "南部",
    "home": "https://www.city.naha.okinawa.jp/",
    "ok": true,
-   "count": 123,
-   "new": 8,
+   "count": 117,
+   "new": 0,
    "errors": []
   },
   {
@@ -223,7 +223,7 @@
    "home": "https://www.city.itoman.lg.jp/",
    "ok": true,
    "count": 100,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -232,7 +232,7 @@
    "home": "https://www.city.tomigusuku.lg.jp/",
    "ok": true,
    "count": 60,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -250,7 +250,7 @@
    "home": "https://www.town.yonabaru.okinawa.jp/",
    "ok": true,
    "count": 100,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -259,7 +259,7 @@
    "home": "https://www.town.haebaru.lg.jp/",
    "ok": true,
    "count": 100,
-   "new": 2,
+   "new": 0,
    "errors": []
   },
   {
@@ -268,7 +268,7 @@
    "home": "https://www.town.yaese.lg.jp/",
    "ok": true,
    "count": 10,
-   "new": 3,
+   "new": 0,
    "errors": []
   },
   {
@@ -286,7 +286,7 @@
    "home": "https://www.vill.zamami.okinawa.jp/",
    "ok": true,
    "count": 100,
-   "new": 0,
+   "new": 1,
    "errors": []
   },
   {
@@ -340,7 +340,7 @@
    "home": "https://www.city.miyakojima.lg.jp/",
    "ok": true,
    "count": 50,
-   "new": 4,
+   "new": 0,
    "errors": []
   },
   {
@@ -358,7 +358,7 @@
    "home": "https://www.city.ishigaki.okinawa.jp/",
    "ok": true,
    "count": 60,
-   "new": 4,
+   "new": 0,
    "errors": []
   },
   {
@@ -376,7 +376,7 @@
    "home": "https://www.town.yonaguni.okinawa.jp/",
    "ok": true,
    "count": 30,
-   "new": 1,
+   "new": 0,
    "errors": []
   }
  ]

@@ -2,6 +2,56 @@
 {
 "muni": "嘉手納町",
 "region": "中部",
+"title": "嘉手納町子育て支援センター学童だより【たいよう１２月号】を掲載します。 - 暮らし情報",
+"link": "https://www.town.kadena.okinawa.jp/life/kur9183.html",
+"cat": "公立保育所・子育て支援センターだより",
+"date": "2026-12-01T11:08:19+09:00",
+"dated": true,
+"first_seen": "2026-11-27T12:58:10+09:00"
+},
+{
+"muni": "宜野湾市",
+"region": "中部",
+"title": "【終了】普天間飛行場における土地の先行取得について",
+"link": "https://www.city.ginowan.lg.jp/soshiki/kichi/1/senkoushutoku/18209.html",
+"cat": "",
+"date": "2026-12-01T08:30:00+09:00",
+"dated": true,
+"first_seen": "2026-11-25T13:48:02+09:00"
+},
+{
+"muni": "八重瀬町",
+"region": "南部",
+"title": "不発弾処理作業へのご協力のお願い",
+"link": "https://www.town.yaese.lg.jp/docs/2026112500014/",
+"cat": "注意情報",
+"date": "2026-12-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-11-27T12:58:10+09:00"
+},
+{
+"muni": "座間味村",
+"region": "南部",
+"title": "【観光客の皆様へ】座間味村観光調査アンケート",
+"link": "https://www.vill.zamami.okinawa.jp/sonsei/kocho/1795918124/",
+"cat": "",
+"date": "2026-11-29T11:00:00+09:00",
+"dated": true,
+"first_seen": "2026-11-29T11:52:55+09:00"
+},
+{
+"muni": "北中城村",
+"region": "中部",
+"title": "北中城村デジタル田園都市構想総合戦略及び地方創生推進交付金事業等の事業評価について",
+"link": "https://www.vill.kitanakagusuku.lg.jp/kakuka/kikaku/kikaku/sougousenryaku/4936.html",
+"cat": "",
+"date": "2026-11-29T07:45:18+09:00",
+"dated": true,
+"first_seen": "2026-11-29T11:52:55+09:00"
+},
+{
+"muni": "嘉手納町",
+"region": "中部",
 "title": "特定事業の選定について（中央区地域優良賃貸住宅整備事業） - お知らせ",
 "link": "https://www.town.kadena.okinawa.jp/info/n9188.html",
 "cat": "",
@@ -478,26 +528,6 @@
 "date": "2026-11-27T13:00:00+09:00",
 "dated": true,
 "first_seen": "2026-11-28T12:45:59+09:00"
-},
-{
-"muni": "嘉手納町",
-"region": "中部",
-"title": "嘉手納町子育て支援センター学童だより【たいよう１２月号】を掲載します。 - 暮らし情報",
-"link": "https://www.town.kadena.okinawa.jp/life/kur9183.html",
-"cat": "公立保育所・子育て支援センターだより",
-"date": "2026-11-27T12:58:10+09:00",
-"dated": false,
-"first_seen": "2026-11-27T12:58:10+09:00"
-},
-{
-"muni": "八重瀬町",
-"region": "南部",
-"title": "不発弾処理作業へのご協力のお願い",
-"link": "https://www.town.yaese.lg.jp/docs/2026112500014/",
-"cat": "注意情報",
-"date": "2026-11-27T12:58:10+09:00",
-"dated": false,
-"first_seen": "2026-11-27T12:58:10+09:00"
 },
 {
 "muni": "沖縄県",
@@ -1458,16 +1488,6 @@
 "date": "2026-11-25T14:00:27+09:00",
 "dated": true,
 "first_seen": "2026-11-26T12:59:25+09:00"
-},
-{
-"muni": "宜野湾市",
-"region": "中部",
-"title": "【終了】普天間飛行場における土地の先行取得について",
-"link": "https://www.city.ginowan.lg.jp/soshiki/kichi/1/senkoushutoku/18209.html",
-"cat": "",
-"date": "2026-11-25T13:48:02+09:00",
-"dated": false,
-"first_seen": "2026-11-25T13:48:02+09:00"
 },
 {
 "muni": "久米島町",
@@ -25266,66 +25286,6 @@
 "link": "https://www.vill.nakagusuku.okinawa.jp/kurashi/suido/taifutaisaku/",
 "cat": "",
 "date": "2026-06-02T14:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "今帰仁村",
-"region": "北部",
-"title": "今帰仁村不妊・不育治療費助成事業について",
-"link": "https://www.nakijin.jp/pagtop/topics/1973.html",
-"cat": "",
-"date": "2026-06-02T10:14:55+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "大宜味村",
-"region": "北部",
-"title": "大宜味村農業委員会 農業委員の募集状況について（最終公表）",
-"link": "https://www.vill.ogimi.okinawa.jp/soshiki/nourinsuisanka/gyomu/nogyo_ringyo_suisan/nogyo/1513.html",
-"cat": "",
-"date": "2026-06-02T09:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "恩納村",
-"region": "北部",
-"title": "避難所の閉鎖と業務再開について",
-"link": "https://www.vill.onna.okinawa.jp/topics/1780353120/",
-"cat": "",
-"date": "2026-06-02T07:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "大宜味村",
-"region": "北部",
-"title": "大宜味村長選挙及び大宜味村議会議員選挙の期日について",
-"link": "https://www.vill.ogimi.okinawa.jp/soshiki/somu/gyomu/senkyokannriiinkai/1526.html",
-"cat": "",
-"date": "2026-06-02T00:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "恩納村",
-"region": "北部",
-"title": "台風6号の影響に伴う恩納村立小中学校の休校について",
-"link": "https://www.vill.onna.okinawa.jp/topics/1780314649/",
-"cat": "",
-"date": "2026-06-01T20:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "中城村",
-"region": "中部",
-"title": "高齢者福祉サービス",
-"link": "https://www.vill.nakagusuku.okinawa.jp/kenko_fukushi/kaigo_koureisha/koureishafukushi/",
-"cat": "",
-"date": "2026-06-01T20:00:00+09:00",
 "dated": true,
 "first_seen": "2026-11-14T19:35:22+09:00"
 }
