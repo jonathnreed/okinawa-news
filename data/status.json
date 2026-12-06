@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T12:25:26+09:00",
+ "updated": "2026-12-06T12:01:35+09:00",
  "sources": [
   {
    "name": "沖縄県",
    "region": "県",
    "home": "https://www.pref.okinawa.lg.jp/",
    "ok": true,
-   "count": 173,
+   "count": 168,
    "new": 0,
    "errors": []
   },
@@ -177,7 +177,7 @@
    "region": "中部",
    "home": "https://www.chatan.jp/",
    "ok": true,
-   "count": 46,
+   "count": 41,
    "new": 0,
    "errors": []
   },
@@ -195,7 +195,7 @@
    "region": "中部",
    "home": "https://www.vill.nakagusuku.okinawa.jp/",
    "ok": true,
-   "count": 98,
+   "count": 97,
    "new": 0,
    "errors": []
   },
@@ -213,8 +213,8 @@
    "region": "南部",
    "home": "https://www.city.naha.okinawa.jp/",
    "ok": true,
-   "count": 128,
-   "new": 2,
+   "count": 125,
+   "new": 0,
    "errors": []
   },
   {
@@ -277,7 +277,7 @@
    "home": "https://www.vill.tokashiki.okinawa.jp/",
    "ok": true,
    "count": 60,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -358,7 +358,7 @@
    "home": "https://www.city.ishigaki.okinawa.jp/",
    "ok": true,
    "count": 60,
-   "new": 0,
+   "new": 1,
    "errors": []
   },
   {
