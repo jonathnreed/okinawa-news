@@ -1,5 +1,25 @@
 [
 {
+"muni": "糸満市",
+"region": "南部",
+"title": "12月19日開催「明日からできる！子育てのヒント―感情の波と向き合う、学校やご家庭での関わり方―」参加者募集中",
+"link": "https://www.city.itoman.lg.jp/soshiki/6/41346.html",
+"cat": "政策推進課",
+"date": "2026-12-12T19:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-12T20:44:02+09:00"
+},
+{
+"muni": "那覇市",
+"region": "南部",
+"title": "「令和8年度 那覇市マンション管理セミナー」のお知らせ",
+"link": "https://www.city.naha.okinawa.jp/kurasitetuduki/life/1002061/1013412.html",
+"cat": "",
+"date": "2026-12-12T00:05:03+09:00",
+"dated": true,
+"first_seen": "2026-12-12T20:44:02+09:00"
+},
+{
 "muni": "沖縄県",
 "region": "県",
 "title": "令和8年度 地域デジタル活用支援業務に係る企画提案募集",
@@ -218,6 +238,16 @@
 "date": "2026-12-11T14:38:30+09:00",
 "dated": true,
 "first_seen": "2026-12-11T20:26:26+09:00"
+},
+{
+"muni": "久米島町",
+"region": "南部",
+"title": "令和８年度「地方創生応援税制（企業版ふるさと納税）に係る大臣表彰」の受賞決定について",
+"link": "https://www.town.kumejima.okinawa.jp/docs/2026120400016/",
+"cat": "新着情報",
+"date": "2026-12-11T14:29:38+09:00",
+"dated": true,
+"first_seen": "2026-12-12T20:44:02+09:00"
 },
 {
 "muni": "国頭村",
@@ -31866,56 +31896,6 @@
 "link": "https://www.vill.zamami.okinawa.jp/article/1781589202/",
 "cat": "",
 "date": "2026-06-16T07:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "東村",
-"region": "北部",
-"title": "令和8年第4回定例会（6月16日～）一般質問・会期日程",
-"link": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/gikaijimukyoku/kaikiippan/3192.html",
-"cat": "",
-"date": "2026-06-15T17:51:07+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "恩納村",
-"region": "北部",
-"title": "大雨警報発令に伴うお知らせ",
-"link": "https://www.vill.onna.okinawa.jp/topics/1781511362/",
-"cat": "",
-"date": "2026-06-15T17:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "恩納村",
-"region": "北部",
-"title": "恩納村宿泊施設の実態調査・健全化推進業務に関する公募型プロポーザルについて",
-"link": "https://www.vill.onna.okinawa.jp/topics/1781480408/",
-"cat": "",
-"date": "2026-06-15T08:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "南大東村",
-"region": "南部",
-"title": "一時あずかり事業",
-"link": "https://www.vill.minamidaito.okinawa.jp/site/hoken-c/1486.html",
-"cat": "福祉民生課",
-"date": "2026-06-15T00:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "南大東村",
-"region": "南部",
-"title": "南大東村森林整備計画の更新について",
-"link": "https://www.vill.minamidaito.okinawa.jp/page/1461.html",
-"cat": "産業課",
-"date": "2026-06-15T00:00:00+09:00",
 "dated": true,
 "first_seen": "2026-11-14T19:35:22+09:00"
 }
