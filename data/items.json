@@ -592,7 +592,7 @@
 {
 "muni": "石垣市",
 "region": "八重山",
-"title": "市公式ホームページ 一部機能の停止について",
+"title": "【続報】市公式ホームページ 一部機能の停止について",
 "link": "https://www.city.ishigaki.okinawa.jp/soshiki/dx/5/12770.html",
 "cat": "",
 "date": "2026-12-17T23:00:00+09:00",
@@ -1038,6 +1038,16 @@
 "date": "2026-12-17T07:00:00+09:00",
 "dated": true,
 "first_seen": "2026-12-08T16:27:38+09:00"
+},
+{
+"muni": "西原町",
+"region": "中部",
+"title": "地域包括支援センターの運営に関するサウンディング調査を実施しています",
+"link": "https://www.town.nishihara.okinawa.jp/soshiki/7/17188.html",
+"cat": "福祉課",
+"date": "2026-12-17T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-20T09:33:54+09:00"
 },
 {
 "muni": "渡名喜村",
@@ -34866,36 +34876,6 @@
 "link": "https://www.vill.zamami.okinawa.jp/article/1782191443/",
 "cat": "",
 "date": "2026-06-23T13:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "南大東村",
-"region": "南部",
-"title": "会議の結果 2026年第2回定例会",
-"link": "https://www.vill.minamidaito.okinawa.jp/page/1531.html",
-"cat": "議会事務局",
-"date": "2026-06-23T00:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "座間味村",
-"region": "南部",
-"title": "第49回ヨットレース 開催可否判断の日程について（台風７号）",
-"link": "https://www.vill.zamami.okinawa.jp/article/1782119434/",
-"cat": "",
-"date": "2026-06-22T17:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "宜野座村",
-"region": "北部",
-"title": "個人情報を考える週間について（6月22日から28日）",
-"link": "https://www.vill.ginoza.okinawa.jp/soshiki/1001/oshirase/1405.html",
-"cat": "暮らし・手続き",
-"date": "2026-06-22T16:29:47+09:00",
 "dated": true,
 "first_seen": "2026-11-14T19:35:22+09:00"
 }
