@@ -1,5 +1,95 @@
 [
 {
+"muni": "本部町",
+"region": "北部",
+"title": "コンビニ交付はじめました",
+"link": "https://www.town.motobu.okinawa.jp/doc/2026121800044/",
+"cat": "新着",
+"date": "2026-12-21T12:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "石垣市",
+"region": "八重山",
+"title": "令和8年度 公民館活動写真展開催のお知らせ",
+"link": "https://www.city.ishigaki.okinawa.jp/soshiki/ikiiki/2_1/12772.html",
+"cat": "",
+"date": "2026-12-21T09:50:08+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "石垣市",
+"region": "八重山",
+"title": "【宿泊税】課税免除の判定補助ツールを公開しました",
+"link": "https://www.city.ishigaki.okinawa.jp/soshiki/kanko_bunka/ishigakicityaccommodationtax/12757.html",
+"cat": "",
+"date": "2026-12-21T09:24:02+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "宮古島市",
+"region": "宮古",
+"title": "市主催「介護に関する入門的研修」開催のお知らせ｜事業者向け情報｜宮古島市",
+"link": "https://www.city.miyakojima.lg.jp/jigyousya/kaigo/2026-1214-1308-72.html",
+"cat": "宮古島市",
+"date": "2026-12-21T09:00:03+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "読谷村",
+"region": "中部",
+"title": "まなびフェスタ読谷2027 サークル発表会",
+"link": "https://www.vill.yomitan.okinawa.jp/soshiki/bunka_center/7591.html",
+"cat": "",
+"date": "2026-12-21T09:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "南城市",
+"region": "南部",
+"title": "児童館は冬休みも開いてます！",
+"link": "https://www.city.nanjo.okinawa.jp/topics/1796026195/",
+"cat": "",
+"date": "2026-12-21T09:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "北谷町",
+"region": "中部",
+"title": "年末年始の休館のお知らせ【ちゃたんニライセンター】",
+"link": "https://www.chatan.jp/kosodate/plaza/oshirase/nennatunensikyuukan.html",
+"cat": "",
+"date": "2026-12-21T08:40:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "嘉手納町",
+"region": "中部",
+"title": "【お知らせ】令和8年度 ゆんたくだより（第84号）及び第4回ゆんたく会について（自発的活動支援事業） - お知らせ",
+"link": "https://www.town.kadena.okinawa.jp/info/n8325.html",
+"cat": "",
+"date": "2026-12-21T08:36:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "宮古島市",
+"region": "宮古",
+"title": "宮古島市こどもの権利と子育て支援に関する条例（素案）に関する意見募集について｜市の組織｜宮古島市",
+"link": "https://www.city.miyakojima.lg.jp/soshiki/shityo/kodomokatei/kosodate/oshirase/2026joureiikenboshu.html",
+"cat": "宮古島市",
+"date": "2026-12-21T08:30:05+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
 "muni": "北中城村",
 "region": "中部",
 "title": "「第35回 子育てサポーター養成研修会」 受講者大募集！！",
@@ -8,6 +98,46 @@
 "date": "2026-12-21T08:30:00+09:00",
 "dated": true,
 "first_seen": "2026-12-17T11:05:58+09:00"
+},
+{
+"muni": "那覇市",
+"region": "南部",
+"title": "親子（母子）健康手帳の交付",
+"link": "https://www.city.naha.okinawa.jp/child/ninsin-syussan/1002728/1002730.html",
+"cat": "",
+"date": "2026-12-21T08:00:04+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "浦添市",
+"region": "中部",
+"title": "令和８年度 第２回 こどもの発達講演会の参加者募集",
+"link": "https://www.city.urasoe.lg.jp/doc/2025120300012/",
+"cat": "新着情報",
+"date": "2026-12-21T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "北谷町",
+"region": "中部",
+"title": "北谷町役場の年末年始における業務について",
+"link": "https://www.chatan.jp/choseijoho/nenmatunenshi.html",
+"cat": "",
+"date": "2026-12-21T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
+"muni": "糸満市",
+"region": "南部",
+"title": "令和6年以降の年分のおむつ代の医療費控除事項証明書の発行について",
+"link": "https://www.city.itoman.lg.jp/soshiki/15/26990.html",
+"cat": "介護長寿課",
+"date": "2026-12-21T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
 },
 {
 "muni": "浦添市",
@@ -112,7 +242,7 @@
 {
 "muni": "渡嘉敷村",
 "region": "南部",
-"title": "令和8年度 渡嘉敷村立とかしき保育所入所案内",
+"title": "令和9年度 渡嘉敷村立とかしき保育所入所案内",
 "link": "https://www.vill.tokashiki.okinawa.jp/iryo_kyoiku_fukushi/kosodate_kyoiku/2/1/3312.html",
 "cat": "",
 "date": "2026-12-18T16:42:15+09:00",
@@ -198,6 +328,16 @@
 "date": "2026-12-18T15:00:27+09:00",
 "dated": true,
 "first_seen": "2026-12-19T10:03:17+09:00"
+},
+{
+"muni": "宜野湾市",
+"region": "中部",
+"title": "「おいしい食べきり」全国共同キャンペーンの実施について",
+"link": "https://www.city.ginowan.lg.jp/soshiki/keizai/5/ginowansyouhiseikatsucenter/21137.html",
+"cat": "",
+"date": "2026-12-18T15:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
 },
 {
 "muni": "沖縄市",
@@ -530,6 +670,16 @@
 "first_seen": "2026-12-19T10:03:17+09:00"
 },
 {
+"muni": "糸満市",
+"region": "南部",
+"title": "依存症等の問題を相談してみませんか？",
+"link": "https://www.city.itoman.lg.jp/soshiki/10/41477.html",
+"cat": "健康推進課",
+"date": "2026-12-18T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
 "muni": "沖縄市",
 "region": "中部",
 "title": "「沖縄市立幼稚園の認定こども園移行に関する基本方針（案）」に係るパブリックコメントの実施について",
@@ -788,6 +938,16 @@
 "date": "2026-12-17T13:04:14+09:00",
 "dated": true,
 "first_seen": "2026-12-18T10:16:51+09:00"
+},
+{
+"muni": "南城市",
+"region": "南部",
+"title": "農業者・家庭菜園愛好家向け「販路構築勉強会」参加者募集！",
+"link": "https://www.city.nanjo.okinawa.jp/topics/1797485650/",
+"cat": "",
+"date": "2026-12-17T13:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
 },
 {
 "muni": "那覇市",
@@ -24902,7 +25062,7 @@
 {
 "muni": "大宜味村",
 "region": "北部",
-"title": "大宜味村ホームページお問い合わせフォーム一時停止のお知らせ",
+"title": "大宜味村ホームページお問い合わせフォーム一時停止のお知らせ（令和8年12月18日 復旧済み）",
 "link": "https://www.vill.ogimi.okinawa.jp/soshiki/somu/gyomu/1645.html",
 "cat": "",
 "date": "2026-10-28T11:00:00+09:00",
@@ -33450,6 +33610,16 @@
 "first_seen": "2026-11-14T19:35:22+09:00"
 },
 {
+"muni": "大宜味村",
+"region": "北部",
+"title": "大宜味村高齢者等みまもり体制整備事業について",
+"link": "https://www.vill.ogimi.okinawa.jp/iryo_kenko_fukushi/seikatsu_fukushi/1678.html",
+"cat": "",
+"date": "2026-07-30T18:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-21T09:58:03+09:00"
+},
+{
 "muni": "東村",
 "region": "北部",
 "title": "農業委員の募集状況について",
@@ -34856,26 +35026,6 @@
 "link": "https://www.town.yonabaru.okinawa.jp/soshiki/16/9611.html",
 "cat": "学校教育課",
 "date": "2026-06-24T15:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "座間味村",
-"region": "南部",
-"title": "【重要】第49回座間味ヨットレース開催中止のお知らせ",
-"link": "https://www.vill.zamami.okinawa.jp/article/1782260111/",
-"cat": "",
-"date": "2026-06-24T09:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "座間味村",
-"region": "南部",
-"title": "令和８年度 第２７回サバニ帆漕レース・第１５回マリリンカップ レース結果について",
-"link": "https://www.vill.zamami.okinawa.jp/article/1782191443/",
-"cat": "",
-"date": "2026-06-23T13:00:00+09:00",
 "dated": true,
 "first_seen": "2026-11-14T19:35:22+09:00"
 }
