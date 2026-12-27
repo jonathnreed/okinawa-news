@@ -1,5 +1,45 @@
 [
 {
+"muni": "嘉手納町",
+"region": "中部",
+"title": "嘉手納町子育て支援センター学童だより【たいよう1月号】を掲載します。 - 暮らし情報",
+"link": "https://www.town.kadena.okinawa.jp/life/kur9220.html",
+"cat": "公立保育所・子育て支援センターだより",
+"date": "2026-12-28T11:49:13+09:00",
+"dated": true,
+"first_seen": "2026-12-25T11:13:19+09:00"
+},
+{
+"muni": "うるま市",
+"region": "中部",
+"title": "令和8年度 雑誌スポンサー大募集！！",
+"link": "https://www.city.uruma.lg.jp/3001006000/contents/p000023.html",
+"cat": "子育て・教育",
+"date": "2026-12-26T17:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-27T10:15:48+09:00"
+},
+{
+"muni": "名護市",
+"region": "北部",
+"title": "令和９年1月臨時休館のお知らせ",
+"link": "https://www.city.nago.okinawa.jp/articles/2026122500042/",
+"cat": "お知らせ",
+"date": "2026-12-26T11:30:00+09:00",
+"dated": true,
+"first_seen": "2026-12-27T10:15:48+09:00"
+},
+{
+"muni": "うるま市",
+"region": "中部",
+"title": "令和8年度 冬の特別行事「かるた大会」のお知らせ！（石川図書館）",
+"link": "https://www.city.uruma.lg.jp/3001006000/contents/p000124.html",
+"cat": "子育て・教育",
+"date": "2026-12-26T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-27T10:15:48+09:00"
+},
+{
 "muni": "沖縄県",
 "region": "県",
 "title": "令和8年度 県有施設 Free Wi-Fi整備工事の一般競争入札",
@@ -508,16 +548,6 @@
 "date": "2026-12-25T11:23:39+09:00",
 "dated": true,
 "first_seen": "2026-12-26T11:04:50+09:00"
-},
-{
-"muni": "嘉手納町",
-"region": "中部",
-"title": "嘉手納町子育て支援センター学童だより【たいよう1月号】を掲載します。 - 暮らし情報",
-"link": "https://www.town.kadena.okinawa.jp/life/kur9220.html",
-"cat": "公立保育所・子育て支援センターだより",
-"date": "2026-12-25T11:13:19+09:00",
-"dated": false,
-"first_seen": "2026-12-25T11:13:19+09:00"
 },
 {
 "muni": "石垣市",
@@ -38476,56 +38506,6 @@
 "link": "https://www.vill.tokashiki.okinawa.jp/soshiki/kyoiku/oshirase/3212.html",
 "cat": "",
 "date": "2026-06-30T11:35:06+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "中城村",
-"region": "中部",
-"title": "夏休みESLキャンプ参加者の募集について",
-"link": "https://www.vill.nakagusuku.okinawa.jp/kosodate/learning/1782702324/",
-"cat": "",
-"date": "2026-06-30T09:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "東村",
-"region": "北部",
-"title": "東村国民健康保険税収納対策緊急プラン",
-"link": "https://www.vill.higashi.okinawa.jp/oshirase/2331.html",
-"cat": "",
-"date": "2026-06-30T08:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "多良間村",
-"region": "宮古",
-"title": "令和8年度多良間村職員採用候補者選定試験のお知らせ",
-"link": "https://www.vill.tarama.okinawa.jp/news/5922/",
-"cat": "お知らせ",
-"date": "2026-06-30T00:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "東村",
-"region": "北部",
-"title": "RSウイルス母子免疫ワクチン",
-"link": "https://www.vill.higashi.okinawa.jp/soshikikarasagasu/fukushihokenka/8/ninsanpukenshin/3396.html",
-"cat": "",
-"date": "2026-06-29T17:31:35+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "渡嘉敷村",
-"region": "南部",
-"title": "令和8年第1回「ちゅら島環境美化村内一斉清掃」の実施について",
-"link": "https://www.vill.tokashiki.okinawa.jp/muranoshokai_kurashi_tetsuzuki/gomi_eco/2/3211.html",
-"cat": "",
-"date": "2026-06-29T13:44:35+09:00",
 "dated": true,
 "first_seen": "2026-11-14T19:35:22+09:00"
 }
