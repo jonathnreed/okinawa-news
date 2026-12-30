@@ -5,8 +5,8 @@
 "title": "令和９年度 八重瀬町会計年度任用職員の募集について",
 "link": "https://www.town.yaese.lg.jp/docs/2026120900011/",
 "cat": "採用情報",
-"date": "2026-12-29T13:08:50+09:00",
-"dated": false,
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
 "first_seen": "2026-12-29T13:08:50+09:00"
 },
 {
@@ -5138,6 +5138,16 @@
 "date": "2026-12-18T08:00:00+09:00",
 "dated": true,
 "first_seen": "2026-12-19T10:03:17+09:00"
+},
+{
+"muni": "豊見城市",
+"region": "南部",
+"title": "「一日合同行政相談」開催のご案内",
+"link": "https://www.city.tomigusuku.lg.jp/event_lecture/10339.html",
+"cat": "",
+"date": "2026-12-18T00:00:00+09:00",
+"dated": true,
+"first_seen": "2026-12-30T11:30:09+09:00"
 },
 {
 "muni": "糸満市",
@@ -39156,56 +39166,6 @@
 "link": "https://www.vill.minamidaito.okinawa.jp/page/1589.html",
 "cat": "福祉民生課",
 "date": "2026-07-06T00:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "東村",
-"region": "北部",
-"title": "令和9年4月より水道料金が改定されます",
-"link": "https://www.vill.higashi.okinawa.jp/taisetu_oshirase/3404.html",
-"cat": "",
-"date": "2026-07-03T10:02:21+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "多良間村",
-"region": "宮古",
-"title": "お問い合わせフォーム復旧のお知らせ",
-"link": "https://www.vill.tarama.okinawa.jp/news/5946/",
-"cat": "お知らせ",
-"date": "2026-07-03T00:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "渡嘉敷村",
-"region": "南部",
-"title": "「広報とかしき」令和8年7月号",
-"link": "https://www.vill.tokashiki.okinawa.jp/gyoseijoho/koho/2/reiwa8nen/3216.html",
-"cat": "",
-"date": "2026-07-02T16:26:44+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "座間味村",
-"region": "南部",
-"title": "座間味村受験生合宿派遣事業",
-"link": "https://www.vill.zamami.okinawa.jp/article/1782979565/",
-"cat": "",
-"date": "2026-07-02T16:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "座間味村",
-"region": "南部",
-"title": "令和８年度座間味村まちなか留学派遣事業",
-"link": "https://www.vill.zamami.okinawa.jp/kurashi/kosodate/education/1782978966/",
-"cat": "",
-"date": "2026-07-02T16:00:00+09:00",
 "dated": true,
 "first_seen": "2026-11-14T19:35:22+09:00"
 }
