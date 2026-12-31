@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T11:30:09+09:00",
+ "updated": "2026-12-31T11:16:01+09:00",
  "sources": [
   {
    "name": "沖縄県",
    "region": "県",
    "home": "https://www.pref.okinawa.lg.jp/",
    "ok": true,
-   "count": 158,
+   "count": 152,
    "new": 0,
    "errors": []
   },
@@ -96,7 +96,7 @@
    "region": "北部",
    "home": "https://www.iejima.org/",
    "ok": true,
-   "count": 6,
+   "count": 2,
    "new": 0,
    "errors": []
   },
@@ -178,7 +178,7 @@
    "home": "https://www.chatan.jp/",
    "ok": true,
    "count": 40,
-   "new": 0,
+   "new": 1,
    "errors": []
   },
   {
@@ -213,7 +213,7 @@
    "region": "南部",
    "home": "https://www.city.naha.okinawa.jp/",
    "ok": true,
-   "count": 150,
+   "count": 141,
    "new": 0,
    "errors": []
   },
@@ -232,7 +232,7 @@
    "home": "https://www.city.tomigusuku.lg.jp/",
    "ok": true,
    "count": 60,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
