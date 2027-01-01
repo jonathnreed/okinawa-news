@@ -1,5 +1,205 @@
 [
 {
+"muni": "糸満市",
+"region": "南部",
+"title": "くろしお号の紹介・利用について",
+"link": "https://www.city.itoman.lg.jp/soshiki/35/41480.html",
+"cat": "中央図書館",
+"date": "2027-01-01T10:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "伊江村",
+"region": "北部",
+"title": "2027年新年のごあいさつ",
+"link": "https://www.iejima.org/document/2026122500011/",
+"cat": "村長室",
+"date": "2027-01-01T09:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "座間味村",
+"region": "南部",
+"title": "年頭あいさつ",
+"link": "https://www.vill.zamami.okinawa.jp/article/1798524412/",
+"cat": "",
+"date": "2027-01-01T08:30:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "南風原町",
+"region": "南部",
+"title": "【給食】令和9年1月分の献立表について",
+"link": "https://www.town.haebaru.lg.jp/soshiki/17/20863.html",
+"cat": "教育総務課",
+"date": "2027-01-01T08:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "八重瀬町",
+"region": "南部",
+"title": "広報やえせ 令和9年1月号 253号",
+"link": "https://www.town.yaese.lg.jp/docs/2026122300017/",
+"cat": "広報広聴",
+"date": "2027-01-01T08:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "沖縄県",
+"region": "県",
+"title": "令和8年度 国立自然史博物館誘致シンポジウム",
+"link": "https://www.pref.okinawa.lg.jp/kurashikankyo/shizenseibutsu/1004827/1042540.html",
+"cat": "",
+"date": "2027-01-01T00:00:25+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "名護市",
+"region": "北部",
+"title": "議会だよりを更新しました。",
+"link": "https://www.city.nago.okinawa.jp/articles/2026122500035/",
+"cat": "お知らせ",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "宜野湾市",
+"region": "中部",
+"title": "沖縄県労働金庫窓口での上下水道料金納付書（QRコードなし）の受付終了のお知らせ",
+"link": "https://www.city.ginowan.lg.jp/kurashi_tetsuzuki/sumai/3/21097.html",
+"cat": "",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "うるま市",
+"region": "中部",
+"title": "申告会場・日程・手続きの流れ",
+"link": "https://www.city.uruma.lg.jp/1003002000/contents/30771.html",
+"cat": "暮らし・手続き",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "西原町",
+"region": "中部",
+"title": "広報にしはら2027年1月号",
+"link": "https://www.town.nishihara.okinawa.jp/site/kouhou/17323.html",
+"cat": "総務課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "西原町",
+"region": "中部",
+"title": "【令和９年１月】 図書館からのお知らせ",
+"link": "https://www.town.nishihara.okinawa.jp/site/library/17312.html",
+"cat": "文化課（町立図書館）",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "西原町",
+"region": "中部",
+"title": "住民税オンライン申告について",
+"link": "https://www.town.nishihara.okinawa.jp/soshiki/5/16889.html",
+"cat": "税務課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "糸満市",
+"region": "南部",
+"title": "源泉所得税の徴収高計算書提出も納税も、まとめてe-Taxで！",
+"link": "https://www.city.itoman.lg.jp/soshiki/4/40967.html",
+"cat": "税務課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "糸満市",
+"region": "南部",
+"title": "国税庁税務相談チャットボットをご利用ください",
+"link": "https://www.city.itoman.lg.jp/soshiki/4/40965.html",
+"cat": "税務課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "糸満市",
+"region": "南部",
+"title": "個人事業者のみなさまへ",
+"link": "https://www.city.itoman.lg.jp/soshiki/4/40964.html",
+"cat": "税務課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "糸満市",
+"region": "南部",
+"title": "給与所得者のみなさまへ",
+"link": "https://www.city.itoman.lg.jp/soshiki/4/40959.html",
+"cat": "税務課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "糸満市",
+"region": "南部",
+"title": "マイナンバーカードの電子証明書の有効期限切れについて",
+"link": "https://www.city.itoman.lg.jp/soshiki/4/40958.html",
+"cat": "税務課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "八重瀬町",
+"region": "南部",
+"title": "道路等 申請書ダウンロード",
+"link": "https://www.town.yaese.lg.jp/docs/2026122200010/",
+"cat": "許可・認可・届出・申請",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "南大東村",
+"region": "南部",
+"title": "すくすく通信 令和9年1月号",
+"link": "https://www.vill.minamidaito.okinawa.jp/site/hoken-c/2098.html",
+"cat": "福祉民生課",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
+"muni": "石垣市",
+"region": "八重山",
+"title": "令和9年石垣市生年祝式典のお知らせ",
+"link": "https://www.city.ishigaki.okinawa.jp/soshiki/kaigo_choju/seinenniwai/11672.html",
+"cat": "",
+"date": "2027-01-01T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-01T11:30:44+09:00"
+},
+{
 "muni": "八重瀬町",
 "region": "南部",
 "title": "令和９年度 八重瀬町会計年度任用職員の募集について",
@@ -26682,7 +26882,7 @@
 {
 "muni": "糸満市",
 "region": "南部",
-"title": "くろしお号",
+"title": "くろしお号からのお知らせ",
 "link": "https://www.city.itoman.lg.jp/soshiki/35/11654.html",
 "cat": "中央図書館",
 "date": "2026-11-04T10:00:00+09:00",
@@ -27422,7 +27622,7 @@
 {
 "muni": "豊見城市",
 "region": "南部",
-"title": "令和8年度・市長コラム（Vol.39～Vol.47）",
+"title": "令和8年度・市長コラム（Vol.39～Vol.48）",
 "link": "https://www.city.tomigusuku.lg.jp/gyoseijoho/shichonoheya/shichonoheya_2/9611.html",
 "cat": "",
 "date": "2026-11-02T08:30:00+09:00",
@@ -27562,7 +27762,7 @@
 {
 "muni": "豊見城市",
 "region": "南部",
-"title": "広報とみぐすく2026年12月号を発行しました",
+"title": "広報とみぐすく2027年1月号を発行しました",
 "link": "https://www.city.tomigusuku.lg.jp/gyoseijoho/koho_kocho/1/5348.html",
 "cat": "",
 "date": "2026-11-02T00:00:00+09:00",
@@ -27732,7 +27932,7 @@
 {
 "muni": "糸満市",
 "region": "南部",
-"title": "はじめての手話開催（中央図書館）",
+"title": "はじめての手話（中央図書館）",
 "link": "https://www.city.itoman.lg.jp/soshiki/35/36093.html",
 "cat": "中央図書館",
 "date": "2026-11-01T10:00:00+09:00",
@@ -27922,7 +28122,7 @@
 {
 "muni": "沖縄県",
 "region": "県",
-"title": "最新号（美ら島沖縄12月号)",
+"title": "最新号（美ら島沖縄1月号)",
 "link": "https://www.pref.okinawa.lg.jp/kensei/kochokoho/1014705/1014708/1035973.html",
 "cat": "",
 "date": "2026-11-01T00:00:20+09:00",
@@ -28162,7 +28362,7 @@
 {
 "muni": "豊見城市",
 "region": "南部",
-"title": "令和8年12月の市長メッセージを公開しました",
+"title": "令和9年1月の市長メッセージを公開しました",
 "link": "https://www.city.tomigusuku.lg.jp/gyoseijoho/shichonoheya/shichonoheya_1/9655.html",
 "cat": "",
 "date": "2026-11-01T00:00:00+09:00",
