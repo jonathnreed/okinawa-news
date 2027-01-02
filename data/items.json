@@ -1,5 +1,35 @@
 [
 {
+"muni": "伊平屋村",
+"region": "北部",
+"title": "フェリー伊平屋3(フェリーいぜな尚円)の運航時間変更について",
+"link": "https://www.vill.iheya.okinawa.jp/soshiki/0/111.html",
+"cat": "",
+"date": "2027-01-02T00:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-02T11:28:30+09:00"
+},
+{
+"muni": "恩納村",
+"region": "北部",
+"title": "【令和9年度】恩納村会計年度任用職員募集案内（受付：1月4日から22日まで）",
+"link": "https://www.vill.onna.okinawa.jp/topics/1798775161/",
+"cat": "",
+"date": "2027-01-01T12:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-02T11:28:30+09:00"
+},
+{
+"muni": "浦添市",
+"region": "中部",
+"title": "国民健康保険税および後期高齢者医療保険料第７期の納期限について",
+"link": "https://www.city.urasoe.lg.jp/doc/2026110500016/",
+"cat": "新着情報",
+"date": "2027-01-01T12:00:00+09:00",
+"dated": true,
+"first_seen": "2027-01-02T11:28:30+09:00"
+},
+{
 "muni": "糸満市",
 "region": "南部",
 "title": "くろしお号の紹介・利用について",
@@ -39336,46 +39366,6 @@
 "link": "https://www.vill.higashi.okinawa.jp/lifescene/kosodate_kyoiku/3414.html",
 "cat": "",
 "date": "2026-07-06T13:02:47+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "恩納村",
-"region": "北部",
-"title": "恩納村議会議員選挙 立候補予定者説明会について",
-"link": "https://www.vill.onna.okinawa.jp/organize/section/1484816837/1783301756/",
-"cat": "",
-"date": "2026-07-06T10:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "座間味村",
-"region": "南部",
-"title": "第８期座間味村障害福祉計画及び第４期座間味村障害児福祉計画策定業務委託一般入札の公募について",
-"link": "https://www.vill.zamami.okinawa.jp/article/1782362095/",
-"cat": "",
-"date": "2026-07-06T08:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "座間味村",
-"region": "南部",
-"title": "座間味村第10期高齢者保健福祉計画策定業務委託一般入札の公募について",
-"link": "https://www.vill.zamami.okinawa.jp/article/1782361043/",
-"cat": "",
-"date": "2026-07-06T08:00:00+09:00",
-"dated": true,
-"first_seen": "2026-11-14T19:35:22+09:00"
-},
-{
-"muni": "南大東村",
-"region": "南部",
-"title": "シニアのための転倒予防教室（8月）",
-"link": "https://www.vill.minamidaito.okinawa.jp/page/1589.html",
-"cat": "福祉民生課",
-"date": "2026-07-06T00:00:00+09:00",
 "dated": true,
 "first_seen": "2026-11-14T19:35:22+09:00"
 }
